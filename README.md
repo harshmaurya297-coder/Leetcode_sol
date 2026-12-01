@@ -173,6 +173,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -191,6 +192,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Trie
@@ -446,6 +448,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0493-reverse-pairs](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0493-reverse-pairs) |
 | [0700-search-in-a-binary-search-tree](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0700-search-in-a-binary-search-tree) |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -479,6 +482,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -515,4 +519,20 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1352-product-of-the-last-k-numbers) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
