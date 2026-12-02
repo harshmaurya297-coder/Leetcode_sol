@@ -1,14 +1,4 @@
-class Solution {
-    void dfs(int idx, vector<vector<int>>& adj, string&    temp, vector<bool>& vis, vector<int>& index, string& s){
-        vis[idx] = true;
-        temp += s[idx];
-        index.push_back(idx);
-
-        for(int it : adj[idx])
-            if(!vis[it])
-                dfs(it, adj, temp, vis, index, s);
-    }
-    
+class Solution { 
 public:
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         string ans = s;
@@ -22,20 +12,44 @@ public:
         }
 
         vector<bool> vis(n, false);
-        //dfs
+        //iterative dfs
         for(int i = 0; i < n; i++){
             if(!vis[i]){
+                
                 vector<int> index;
-                string temp;
 
-                dfs(i, adj, temp, vis, index, s);
-                ranges:: sort(temp);
-                ranges:: sort(index);
+                priority_queue<char,vector<char>, greater<char>> maxHeap;
 
-                for (int j = 0; j < index.size(); j++) 
-                    ans[index[j]] = temp[j];
+                stack<int> st;
+                st.push(i);
+                vis[i] = true;
+                
+
+                while(!st.empty()) {
+                    int node = st.top();
+                    st.pop();
+
+                    index.push_back(node);
+                    maxHeap.push(s[node]);
+
+                    for(auto it: adj[node]){
+                        if(!vis[it]){
+                            st.push(it);
+                            vis[it] = true;
+                        }
+                    }
+                }
+                
+                ranges::sort(index);
+
+                // Assign smallest characters
+                for (int idx : index) {
+                    ans[idx] = maxHeap.top();
+                    maxHeap.pop();
+                }
             }
         }
+        
         return ans;
     }
 };
