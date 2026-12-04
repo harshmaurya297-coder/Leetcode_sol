@@ -66,6 +66,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0036-valid-sudoku) |
 | [0128-longest-consecutive-sequence](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0202-happy-number) |
@@ -113,6 +114,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0022-generate-parentheses) |
@@ -170,6 +172,7 @@
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/harshmaurya297-coder/Leetcode_sol/tree/master/0202-happy-number) |
