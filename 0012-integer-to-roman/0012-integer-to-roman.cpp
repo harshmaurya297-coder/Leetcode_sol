@@ -7,17 +7,12 @@ public:
 
         string ans = "";
 
-        while(num > 0) {
-            
-            auto it = lower_bound(values.begin(), values.end(), num, greater<int>());
-
-            int idx = it - values.begin();
-
-            ans += symbols[idx];
-
-            num -= values[idx];
+        for(int i = 0; i < 13; i++){
+            while (num >= values[i]){
+                ans += symbols[i];
+                num -= values[i];
+            }
         }
-
         return ans;
     }
 };
